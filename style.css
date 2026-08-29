@@ -1,0 +1,63 @@
+header{
+    background-color: rgb(15, 85, 100);
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+.navigation {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    background-color: rgba(27, 111, 130, 0.429); 
+}
+
+.navigation a{
+    padding: 15px 30px;
+    text-align: center;
+    color: white;
+}
+
+.web-concept {
+    color: rgb(13, 52, 61);
+    font-size: 50px;
+}
+
+.client-server{
+    background-color: rgb(15, 85, 100) ;
+    font-size: 30px;
+    padding: 10px;
+    color: rgb(232, 222, 222);
+}
+
+.dns{
+    background-color: rgb(15, 85, 100) ;
+    font-size: 30px;
+    padding: 10px;
+    color: rgb(232, 222, 222);
+}
+
+.http{
+    background-color: rgb(15, 85, 100) ;
+    font-size: 30px;
+    padding: 10px;
+    color: rgb(232, 222, 222);
+}
+
+.multi-title{
+    color: rgb(13, 52, 61);
+    font-size: 50px;
+}
+
+.form-title{
+    color: rgb(13, 52, 61);
+    font-size: 50px;
+}
+
+input, select, button {
+            width: 50%;
+            padding: 8px 12px;
+            box-sizing: border-box;
+        }
