@@ -2,11 +2,6 @@ header{
     background-color: rgb(15, 85, 100);
 }
 
-h1{
-    text-align: center;
-    color: white;
-}
-
 .navigation {
     list-style: none;
     display: flex;
