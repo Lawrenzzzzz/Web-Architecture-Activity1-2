@@ -24,76 +24,77 @@
     <hr>
 </header>
 <body>
-    <section id="architecture" class="archi">
-        <h2 class="web-concept" style="text-decoration: underline; font-weight: bold;">
-            1. Web Architecture Concepts
-        </h2>
-        <hr>
-        <article class="client-server">
-            <h3>Client Server Model</h3>
-            <p>The Client (your browser) sends a request, and the Server returns the web page response</p>
-        </article>
+    <main>
+        <section id="architecture" class="archi">
+            <h2 class="web-concept" style="text-decoration: underline; font-weight: bold;">
+                1. Web Architecture Concepts
+            </h2>
+            <hr>
+            <article class="client-server">
+                <h3>Client Server Model</h3>
+                <p>The Client (your browser) sends a request, and the Server returns the web page response</p>
+            </article>
+            <hr>
+
+            <article class="dns">
+                <h3>DNS (Domain Name System)</h3>
+                <p>Translate human-friendly domain name (like <a href="https://example.com/">example.com</a>) into numeric IP address</p>
+            </article>
+            <hr>
+
+            <article class="http">
+                <h2>HTTP vs HTTPS</h2> 
+                <p>HTTP sends data in plain text, while HTTPS encrypts data securely using SSL/TLS.</p>
+            </article>
+            
+        </section>
         <hr>
 
-        <article class="dns">
-            <h3>DNS (Domain Name System)</h3>
-            <p>Translate human-friendly domain name (like <a href="https://example.com/">example.com</a>) into numeric IP address</p>
-        </article>
+        <section id="multimedia">
+            <h2 class="multi-title">
+                2. HTML5 Multimedia 
+            </h2>
+            <p style="font-weight: bold;"> Audio Tag:</p>
+            <audio controls>
+                <source src="src/horse.mp3" type="audio/mpeg">
+            </audio>
+            <p style="font-weight: bold;"> Video Tag:</p>
+            <video controls>
+                <source src="src/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
         <hr>
-
-        <article class="http">
-            <h2>HTTP vs HTTPS</h2> 
-            <p>HTTP sends data in plain text, while HTTPS encrypts data securely using SSL/TLS.</p>
-        </article>
+        <br><br>
         
-    </section>
-    <hr>
 
-    <section id="multimedia">
-        <h2 class="multi-title">
-            2. HTML5 Multimedia 
-        </h2>
-        <p style="font-weight: bold;"> Audio Tag:</p>
-        <audio controls>
-            <source src="src/horse.mp3" type="audio/mpeg">
-        </audio>
-        <p style="font-weight: bold;"> Video Tag:</p>
-        <video controls>
-            <source src="src/mov_bbb.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-        </video>
-    </section>
-    <hr>
-    <br><br>
-    
+        <section id="form-section">
+            <h2 class="form-title">
+                3. HTML5 Form & Validation
+            </h2>
+            <form action="/submit" method="POST">
+                <label for="fname">Full Name:</label><br>
+                <input class="full-name"  id="fname" type="text" required>
+                <br><br>
 
-    <section id="form-section">
-        <h2 class="form-title">
-            3. HTML5 Form & Validation
-        </h2>
-         <form action="/submit" method="POST">
-            <label for="fname">Full Name:</label><br>
-            <input class="full-name"  id="fname" type="text" required>
-            <br><br>
+                <label for="email">Email Address:</label><br>
+                <input id="email" type="email" required>
+                <br><br>
 
-            <label for="email">Email Address:</label><br>
-            <input id="email" type="email" required>
-            <br><br>
+                <label for="encryption">Which protocol uses encryption?</label><br>
+                <select id="encryption" name="encryption">
+                    <option value=""> Select an Option </option>
+                    <option value="https">HTTPS</option>
+                    <option value="http">HTTP</option>
+                    <option value="ftp">FTP</option>
+                </select>
+                <br><br>
 
-            <label for="encryption">Which protocol uses encryption?</label><br>
-            <select id="encryption" name="encryption">
-                <option value=""> Select an Option </option>
-                <option value="https">HTTPS</option>
-                <option value="http">HTTP</option>
-                <option value="ftp">FTP</option>
-            </select>
-            <br><br>
+                <button type="submit">Submit Form</button>
+            </form>
+            
 
-            <button type="submit">Submit Form</button>
-         </form>
-         
-
-    </section>
-    
+        </section>
+    </main>
 </body>
 </html>
